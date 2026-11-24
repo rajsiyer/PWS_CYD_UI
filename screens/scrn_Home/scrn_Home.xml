@@ -1,18 +1,12 @@
 <screen permanent="true">
 	<view extends="lv_obj" width="100%" height="100%" style_bg_color="0x000f1e" style_bg_opa="100%">
-		<bar name="bar1" subject="subject_moisture1" x="20" y="50" min="0" max="100" color="0x00FF00" />
-
-		<bar name="bar2" x="20" y="80" subject="subject_moisture2" min="0" max="100" color="0x00FF00" />
-
-		<bar name="bar3" x="20" y="110" subject="subject_moisture3" min="0" max="100" color="0x00FF00" />
-
-		<bar name="bar4" x="20" y="140" subject="subject_moisture4" min="0" max="100" color="0x00FF00" />
+		<Meter_100 x="8" y="20" subject="subject_moisture1" lbl="Pot-1" width="95" height="95" />
 
 		<!-- Add your code here -->
 		<button
 			name="btnMan"
 			x="8"
-			y="201"
+			y="208"
 			radius="3"
 			text_color="0xfcfcfc"
 			bg_color="0x8a0e05"
@@ -34,8 +28,8 @@
 			text_color="0xfcfcfc"
 			height="30"
 			width="70"
-			y="98"
 			icon="icon_settings"
+			y="102"
 		>
 			<screen_create_event trigger="clicked" anim_type="none" duration="0" delay="0" screen="scrn_Set1" />
 		</button>
@@ -46,52 +40,17 @@
 			text="Calib"
 			style_align="left_mid"
 			x="242"
-			y="98"
 			text_color="0xffffff"
 			width="70"
 			height="30"
 			radius="3"
 			icon=""
+			y="104"
 		>
 			<screen_create_event trigger="clicked" anim_type="none" duration="0" delay="0" screen="scrn_Calib" />
 		</button>
-		<h5 name="h5_1" text="Plant Watering System" style_text_color="0xfff887" width="221" height="20" x="50" y="6" />
+		<h5 name="h5_1" text="PLANT WATERING SYSTEM" style_text_color="0xfff887" width="260" height="18" x="36" y="4" />
 
-		<text
-			name="Moist1"
-			x="72"
-			y="45"
-			style_text_color="0x86fa7e"
-			bind_text="subject_moisture1"
-			bind_text-fmt="%d"
-		/>
-
-		<text
-			name="Moist2"
-			x="72"
-			y="75"
-			style_text_color="0x86fa7e"
-			bind_text="subject_moisture2"
-			bind_text-fmt="%d"
-		/>
-
-		<text
-			name="Moist3"
-			x="77"
-			y="106"
-			style_text_color="0x86fa7e"
-			bind_text="subject_moisture3"
-			bind_text-fmt="%d"
-		/>
-
-		<text
-			name="Moist4"
-			x="72"
-			y="135"
-			style_text_color="0x86fa7e"
-			bind_text="subject_moisture4"
-			bind_text-fmt="%d"
-		/>
 		<button
 			name="btnTrends"
 			bg_color="0x18b06b"
@@ -99,13 +58,18 @@
 			style_align="left_mid"
 			radius="3"
 			x="164"
-			y="98"
 			text_color="0xfcfcfc"
 			height="30"
 			width="70"
 			icon="icon_clock"
+			y="102"
 		>
 			<screen_create_event trigger="clicked" anim_type="none" duration="0" delay="0" screen="scrn_History" />
 		</button>
+		<text name="Time_loc" x="272" y="39" style_text_color="0x86fa7e" bind_text="Loc_Time" bind_text-fmt="%s" />
+
+		<Meter_100 x="155" y="20" subject="subject_moisture2" lbl="Pot-2" width="95" height="95" />
+		<Meter_100 x="10" y="108" subject="subject_moisture3" lbl="Pot-3" width="95" height="95" />
+		<Meter_100 y="108" subject="subject_moisture4" lbl="Pot-4" width="95" height="95" x="160" />
 	</view>
 </screen>

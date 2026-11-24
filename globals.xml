@@ -197,6 +197,7 @@
 		<string name="Wifi_SSID" value="" help="SSID of the Wi-lan network" />
 		<string name="Wifi_status" value="" help="Status the WiFi link" />
 		<string name="sjt_confirm_message" value="" help="Suitable message for confirming change" />
+		<string name="Loc_Time" value="--:--" help="Local Time from network"/>
 	</subjects>
 
 	<images>

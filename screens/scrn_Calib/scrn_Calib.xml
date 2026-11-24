@@ -1,7 +1,7 @@
 <screen>
 	<view extends="lv_obj" style_bg_color="0x2c0f01" style_bg_opa="100%">
 		<!-- Add your code here -->
-		<button name="butnHome" x="5" y="201" bg_color="0x8a0e05" text="Home" radius="10">
+		<button name="butnHome" x="5" y="201" bg_color="0x8a0e05" text="Home" radius="5">
 			<screen_load_event trigger="clicked" anim_type="none" duration="0" delay="0" screen="scrn_Home" />
 		</button>
 
@@ -105,42 +105,9 @@
 		<button name="bW_4" height="25" x="170" y="150" bg_color="0x06218a" text="" width="38" icon="icon_arrow_right">
 			<event_cb trigger="clicked" callback="on_save_request" user_data="7" />
 		</button>
-		<lv_obj
-			name="confirm_overlay"
-			x="0"
-			y="0"
-			width="320"
-			height="240"
-			style_bg_color="0x000000"
-			style_bg_opa="60%"
-			style_border_width="0"
-			style_radius="0"
-		>
-			<bind_flag_if_eq subject="show_confirm" flag="hidden" ref_value="0" />
 
-			<lv_obj
-				name="confirm_box"
-				align="center"
-				width="240"
-				height="110"
-				style_bg_color="0x2c2c2c"
-				style_radius="10"
-				style_pad_all="10"
-			>
-				<text name="confirm_msg" bind_text="sjt_confirm_message" bind_text-fmt="%s" align="top_mid" y="8" />
-
-				<lv_button name="btn_ok" align="bottom_left" x="10" width="90" height="32">
-					<text text="OK" align="center" />
-					<event_cb trigger="clicked" callback="on_confirm_ok" />
-					<subject_set_int_event trigger="clicked" subject="show_confirm" value="0" />
-				</lv_button>
-
-				<lv_button name="btn_cancel" align="bottom_right" x="-10" width="90" height="32">
-					<text name="confirm_cancel_label" text="Cancel" align="center" />
-					<event_cb trigger="clicked" callback="on_confirm_cancel" />
-					<subject_set_int_event trigger="clicked" subject="show_confirm" value="0" />
-				</lv_button>
-			</lv_obj>
-		</lv_obj>
+		<button name="btn_Tch" x="207" y="201" text="Touch Cal" width="100" radius="5" bg_color="0x027a46">
+			<event_cb trigger="clicked" callback="on_touch_calibrate" />
+		</button>
 	</view>
 </screen>

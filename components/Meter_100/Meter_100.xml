@@ -1,0 +1,37 @@
+<component>
+    <api>
+        <prop name="subject" type="subject" />
+		<prop name="lbl" type="string" default="??"/>
+    </api>
+
+    <view extends="lv_obj" width="90" height="90"
+          style_bg_opa="0" style_border_width="0" style_pad_all="0"
+          scrollable="false">
+
+        <arc width="65" height="65" align="center"
+             min="0" max="100"
+             bg_start_angle="135" bg_end_angle="45"
+             style_arc_width="7"
+             style_arc_color="0x96f460"
+			 clickable="false"
+             subject="$subject" />
+
+        <lv_scale
+            width="50" height="50" align="center"
+            mode="round_outer"
+            total_tick_count="9"
+            major_tick_every="2"
+			draw_ticks_on_top="true"
+            label_show="true"
+            angle_range="270"
+            rotation="135" />
+
+        <text align="center"
+              style_text_font="font_heading"
+              style_text_color="0x33b412"
+              bind_text="$subject"
+              bind_text-fmt="%d" />
+			  
+		<text name="caption" x="40" y= "65" style_text_color="0x125cb5" text="$lbl"/>	  
+    </view>
+</component>
