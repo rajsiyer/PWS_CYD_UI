@@ -1,87 +1,118 @@
 <screen>
-	<view extends="lv_obj" style_bg_color="0x051d22" style_bg_opa="100%">
+	<view extends="lv_obj" style_bg_color="0x140f53" style_bg_opa="100%">
 		<!-- Add your code here -->
 		<text name="text_1" x="78" y="7" style_text_color="0xfff887" text="SYSTEM SETTINGS" />
 		<text
 			name="text_2"
 			x="8"
-			y="48"
+			y="32"
 			text="Max Tank Depth (cms)"
 			style_text_color="0xfff887"
 			width="192"
 			height="20"
 		/>
-		<int_spinner subject="sjt_tankHt" x="204" y="43" />
+		<New_spinner subject="sjt_tankHt" x="180" y="27" />
 		<text
 			name="text_3"
-			x="9"
-			y="107"
+			y="92"
 			text="Check Interval (Mins)"
 			style_text_color="0xfff887"
 			width="192"
-			height="20"
+			height="21"
+			x="8"
 		/>
 		<text
 			name="text_5"
-			x="10"
-			y="78"
+			y="62"
 			text="Min.Tank Level (in %)"
 			style_text_color="0xfff887"
 			width="192"
 			height="20"
-		/>
-		<int_spinner subject="sjt_monIntrvl" x="204" y="101" />
-		<int_spinner subject="sjt_minTnkLvl" x="204" y="72" />
-		<text
-			name="text_4"
 			x="8"
-			y="138"
-			text="Screen Timeout (secs.)"
-			style_text_color="0xfff887"
-			width="180"
-			height="20"
 		/>
-		<int_spinner subject="sjt_scrnTimeOut" x="204" y="130" />
+		<New_spinner subject="sjt_monIntrvl" x="180" y="87" />
+		<New_spinner subject="sjt_minTnkLvl" x="180" y="57" />
+		<text name="text_4" x="10" y="166" text="ENABLED CHANNELS" style_text_color="0xfff887" width="96" height="29" />
+		<New_spinner subject="sjt_scrnTimeOut" x="180" y="117" width="121" height="28" />
 		<button
 			name="btn_Save"
-			x="221"
-			y="170"
+			y="206"
 			bg_color="0x444241"
 			text="SAVE"
 			text_color="0xffffff"
 			icon="icon_settings"
-			width="88"
-			height="26"
+			width="80"
 			radius="5"
+			x="140"
+			height="32"
 		>
 			<event_cb trigger="clicked" callback="eSettings_Save" />
 		</button>
 		<button
 			name="btn_Home1"
 			x="8"
-			y="203"
+			y="206"
 			radius="5"
-			bg_color="0x186804"
+			bg_color="0x8e1306"
 			text=""
 			text_color="0xffffff"
 			icon="icon_home"
-			height="25"
+			width="64"
+			height="32"
 		>
 			<screen_load_event trigger="clicked" anim_type="none" duration="0" delay="0" screen="scrn_Home" />
 		</button>
 		<button
 			name="btn_Set1"
-			x="200"
-			y="203"
-			bg_color="0x020cd1"
+			x="227"
+			y="206"
+			bg_color="0xfaa207"
 			text="Settings"
-			text_color="0xffffff"
+			text_color="0x000000"
 			icon="icon_chevron_left"
+			radius="3"
+			width="96"
+			height="32"
 		>
 			<screen_create_event trigger="clicked" anim_type="none" duration="0" delay="0" screen="scrn_Set1" />
 		</button>
-		<button name="btn_network" radius="5" bg_color="0x464242" text="" icon="icon_wifi" x="70" y="203" height="25">
+		<button
+			name="btn_network"
+			radius="5"
+			bg_color="0x464242"
+			text=""
+			icon="icon_wifi"
+			x="79"
+			y="206"
+			height="32"
+			width="54"
+		>
 			<screen_create_event trigger="clicked" anim_type="none" duration="0" delay="0" screen="scrn_wifiSetup" />
 		</button>
+		<switch subject="sjt_Ch1En" x="115" y="170" height="23" width="40">
+			
+		</switch>
+		<switch subject="sjt_Ch2En" x="165" y="170" height="23" width="40">
+			
+		</switch>
+		<switch subject="sjt_Ch3En" x="215" y="170" height="23" width="40">
+			
+		</switch>
+		<switch subject="sjt_Ch4En" x="265" y="170" height="23" width="40">
+			
+		</switch>
+		<text
+			name="text_6"
+			x="8"
+			y="122"
+			text="Screen Timeout (secs.)"
+			style_text_color="0xfff887"
+			width="180"
+			height="20"
+		/>
+		<text name="text_7" x="115" y="150" text="Ch-1" style_text_color="0xfff887" width="33" height="18" />
+		<text name="text_8" x="163" y="150" text="Ch-2" style_text_color="0xfff887" width="33" height="18" />
+		<text name="text_9" x="215" y="150" text="Ch-3" style_text_color="0xfff887" width="33" height="18" />
+		<text name="text_10" x="263" y="150" text="Ch-4" style_text_color="0xfff887" width="36" height="18" />
 	</view>
 </screen>

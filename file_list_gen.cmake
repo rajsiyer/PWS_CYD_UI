@@ -25,6 +25,7 @@ list(
   ${CMAKE_CURRENT_LIST_DIR}/components/list/list_separator/list_separator_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/list/list/list_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/Meter_100/Meter_100_gen.c
+  ${CMAKE_CURRENT_LIST_DIR}/components/New_spinner/New_spinner_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/typography/h1/h1_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/typography/h2/h2_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/components/typography/h3/h3_gen.c
@@ -89,4 +90,5 @@ list(
   ${CMAKE_CURRENT_LIST_DIR}/screens/scrn_Manual/scrn_Manual_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/screens/scrn_Set1/scrn_Set1_gen.c
   ${CMAKE_CURRENT_LIST_DIR}/screens/scrn_Set2/scrn_Set2_gen.c
-  ${CMAKE_CURRENT_LIST_DIR}/screens/scrn_wifiSetup/scrn_wifiSetup_gen.c)
+  ${CMAKE_CURRENT_LIST_DIR}/screens/scrn_wifiSetup/scrn_wifiSetup_gen.c
+  ${CMAKE_CURRENT_LIST_DIR}/screens/Test_bed/Test_bed_gen.c)

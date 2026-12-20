@@ -1,9 +1,19 @@
 <screen>
 	<view extends="lv_obj" style_bg_color="0x323230" style_bg_opa="100%">
-		<text name="text_2" x="74" y="3" width="171" height="16" style_text_color="0xfff887" text="NETWORK ACCESS" />
+		<text name="text_2" x="74" y="3" width="171" height="16" style_text_color="0xfff887" text="NETWORK SETUP" />
 		<subject_set_int_event trigger="clicked" subject="show_KB" value="0" />
 
-		<button name="butnHome" x="5" y="201" bg_color="0x8a0e05" text="" radius="5" icon="icon_home">
+		<button
+			name="butnHome"
+			x="5"
+			y="205"
+			bg_color="0x8a0e05"
+			text=""
+			radius="5"
+			icon="icon_home"
+			height="32"
+			width="50"
+		>
 			<screen_load_event trigger="clicked" anim_type="none" duration="0" delay="0" screen="scrn_Home" />
 		</button>
 
@@ -27,6 +37,27 @@
 		<keyboard name="keyboard_1" mode="text_lower" textarea="text_input_1" hidden="true">
 			<bind_flag_if_eq subject="show_KB" flag="hidden" ref_value="0" />
 		</keyboard>
-		<text name="txt_Status" x="200" width="100" style_text_color="0xfff887" bind_text="Wifi_status" y="50" />
+		<text name="txt_Status" x="197" width="100" style_text_color="0xfff887" bind_text="Wifi_status" y="125" />
+		<text name="text_3" x="18" y="126" width="171" height="16" style_text_color="0xfff887" text="NETWORK ACCESS" />
+		<text name="text_4" x="19" y="151" width="87" height="16" style_text_color="0xfff887" text="Hostname:" />
+		<text
+			name="txt_HostName"
+			x="118"
+			width="195"
+			style_text_color="0xfff887"
+			y="154"
+			height="17"
+			text="pws-cyd.local"
+		/>
+		<text name="text_5" x="19" y="176" width="102" height="16" style_text_color="0xfff887" text="IP ADDRESS:" />
+		<text
+			name="txt_IP_Addr"
+			x="120"
+			width="113"
+			style_text_color="0xfff887"
+			y="173"
+			height="16"
+			text="192.168.29.75"
+		/>
 	</view>
 </screen>

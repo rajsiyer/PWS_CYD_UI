@@ -104,7 +104,13 @@
 		<int name="sjt_p1Wet" value="0" min_value="0" max_value="32767" help="Dry Cal Vount for sensor at ADC-0" />
 		<int name="sjt_p2Wet" value="0" min_value="0" max_value="32767" help="Raw Counts from sensor at ADC-1" />
 		<int name="sjt_p3Wet" value="0" min_value="0" max_value="32767" help="Raw Counts from sensor at ADC-2" />
-		<int name="sjt_p4Wet" value="0" min_value="0" max_value="32767" help="Raw Counts from sensor at ADC-3" />
+		<int name="sjt_p4Wet" value="0" min_value="0" max_value="32767" help="Raw Counts from sensor at ADC-3" />		
+		
+		<string name="sjt_BatteryText" value="12.2 V - 91%"
+			
+			help="Battery charge level status"
+		/>
+		
 		<int
 			name="subject_moisture1"
 			value="0"
@@ -192,12 +198,18 @@
 		<int name="show_KB" min_value="0" max_value="1" value="0" />
 		<int name="show_confirm" min_value="0" max_value="1" value="0" />
 		<int name="pending_cal_value" value="0" min_value="0" max_value="32767" />
+		<int name="sjt_Ch1En" value="1"  min_value="0" max_value="1"/>
+		<int name="sjt_Ch2En" value="1"  min_value="0" max_value="1"/>
+		<int name="sjt_Ch3En" value="1"  min_value="0" max_value="1"/>
+		<int name="sjt_Ch4En" value="1"  min_value="0" max_value="1"/>
+
 
 		<string name="Wifi_passwd" value="" help="Password for WiFi AP" />
 		<string name="Wifi_SSID" value="" help="SSID of the Wi-lan network" />
 		<string name="Wifi_status" value="" help="Status the WiFi link" />
 		<string name="sjt_confirm_message" value="" help="Suitable message for confirming change" />
 		<string name="Loc_Time" value="--:--" help="Local Time from network"/>
+		
 	</subjects>
 
 	<images>

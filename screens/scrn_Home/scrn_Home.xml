@@ -6,12 +6,12 @@
 		<button
 			name="btnMan"
 			x="8"
-			y="208"
+			y="207"
 			radius="3"
 			text_color="0xfcfcfc"
 			bg_color="0x8a0e05"
 			text=""
-			height="30"
+			height="32"
 			width="70"
 			icon="icon_user"
 		>
@@ -26,7 +26,7 @@
 			radius="3"
 			x="86"
 			text_color="0xfcfcfc"
-			height="30"
+			height="32"
 			width="70"
 			icon="icon_settings"
 			y="102"
@@ -42,10 +42,10 @@
 			x="242"
 			text_color="0xffffff"
 			width="70"
-			height="30"
+			height="32"
 			radius="3"
 			icon=""
-			y="104"
+			y="103"
 		>
 			<screen_create_event trigger="clicked" anim_type="none" duration="0" delay="0" screen="scrn_Calib" />
 		</button>
@@ -59,7 +59,7 @@
 			radius="3"
 			x="164"
 			text_color="0xfcfcfc"
-			height="30"
+			height="32"
 			width="70"
 			icon="icon_clock"
 			y="102"
@@ -68,8 +68,10 @@
 		</button>
 		<text name="Time_loc" x="272" y="39" style_text_color="0x86fa7e" bind_text="Loc_Time" bind_text-fmt="%s" />
 
-		<Meter_100 x="155" y="20" subject="subject_moisture2" lbl="Pot-2" width="95" height="95" />
+		<Meter_100 x="129" y="20" subject="subject_moisture2" lbl="Pot-2" width="95" height="95" />
 		<Meter_100 x="10" y="108" subject="subject_moisture3" lbl="Pot-3" width="95" height="95" />
-		<Meter_100 y="108" subject="subject_moisture4" lbl="Pot-4" width="95" height="95" x="160" />
+		<Meter_100 y="107" subject="subject_moisture4" lbl="Pot-4" width="95" height="95" x="130" />
+
+		<text name="B_Msg" x="231" y="107" style_text_color="0x86fa7e" bind_text="sjt_BatteryText"  />
 	</view>
 </screen>
